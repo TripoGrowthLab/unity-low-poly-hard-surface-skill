@@ -1,0 +1,37 @@
+{
+  "generation_prompt": "One compact rectangular expedition cargo crate, stylized video game supply box, dark petrol teal painted metal panels with thick orange corner guards and ivory central latch, four chunky feet, clean flat lid, chamfered edges, front mounted recessed handle, hard surface prop, realistic proportions, slightly worn, large legible forms, closed box, no lettering, no ground, no extra objects.",
+  "tasks": [
+    {
+      "task_type": "text_to_model",
+      "model_version": "v3.5-20261108",
+      "status": "success",
+      "create_time": "2026-12-30T19:03:14.531Z",
+      "finish_time": "2026-12-30T19:04:47.721Z",
+      "family": "hd",
+      "texture": true,
+      "texture_quality": "standard",
+      "pbr": true,
+      "face_limit": 18000
+    },
+    {
+      "task_type": "remesh_model",
+      "model_version": "P-v4.0-20261209",
+      "status": "success",
+      "create_time": "2026-12-30T19:07:05.572Z",
+      "finish_time": "2026-12-30T19:08:41.322Z",
+      "quad": false,
+      "do_bake": true,
+      "face_limit": 2400
+    },
+    {
+      "task_type": "remesh_model",
+      "model_version": "P-v4.0-20261209",
+      "status": "success",
+      "create_time": "2026-12-30T19:09:31.368Z",
+      "finish_time": "2026-12-30T19:09:48.992Z",
+      "quad": false,
+      "do_bake": true,
+      "face_limit": 1500
+    }
+  ]
+}
