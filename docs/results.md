@@ -1,5 +1,13 @@
 # Import measurements · expedition crate
 
+**English** · [简体中文](results.zh.md)
+
+**Which LOD fits a 2,400-triangle budget?** Use the exported count. The 2,400 request returned 3,338 triangles. The 1,500 request returned 2,054 and left 346 triangles to spare.
+
+Start with the [near](lod0.jpg) and [far](lod1.jpg) views. If the feet jump when the camera pulls back, check the base height and pivot before making another mesh. If only the latch softens, try moving the transition farther away. The single-view score below cannot tell you when that change becomes noticeable in play.
+
+## Import and silhouette checks
+
 Tuanjie 1.10.4 (2022.3.62t16) on macOS, Built-in pipeline, 31 December 2026 UTC+8. The editor reloaded the saved prefab. [Settings and UTC timestamps](run.json) · [reproduction](workflow.md).
 
 | Source | Requested triangles | Measured | Decision |

@@ -26,7 +26,7 @@
 
 自备模型时，先拿到同一个模型的两档 GLB，使用 [转换脚本](scripts/prepare_fbx.py) 生成含底色、法线图的 FBX 文件夹。将整个文件夹放到 Assets 下，右键选中该文件夹后使用 `Tools → Field Crate LOD → Build selected folder`。推荐在项目副本中运行，脚本会设置法线图的导入类型。
 
-[实测结果](docs/results.md) · [操作步骤与排错](docs/workflow.md) · [智能体操作指引](SKILL.md)
+[实测结果与排错](docs/results.zh.md) · [操作步骤与排错](docs/workflow.md) · [智能体操作指引](SKILL.md)
 
 ## 换成自己的模型
 
